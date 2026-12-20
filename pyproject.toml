@@ -15,7 +15,7 @@ dependencies = [
 ]
 
 [project.scripts]
-isru-tug-econ = "isru_tug_econ:main"
+isru-tug-econ = "isru_tug_econ.cli:main"
 
 [build-system]
 requires = ["uv_build>=0.13.13,<0.14.0"]

@@ -1,2 +1,1 @@
-def main() -> None:
-    print("Hello from isru-tug-econ!")
+"""isru-tug-econ: ISRU propellant tug techno-economic screening tool."""
