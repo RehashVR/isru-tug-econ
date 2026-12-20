@@ -1,0 +1,33 @@
+# Screening baseline: LOX/LH2 cislunar propellant tug.
+# Hauls propellant from LLO/EML-1 to a LEO/GEO depot.
+# All propellant and cost values are literature-order placeholders.
+mission_name: default_cislunar_isru
+
+route:
+  name: LLO/EML-1 to LEO/GEO depot
+  outbound_dv_m_s: 2400.0
+  return_dv_m_s: 2400.0
+  trip_duration_days: 14.0
+  round_trip_turnaround_days: 10.0
+
+tug:
+  propellant: lox_lh2
+  dry_mass_kg: 4000.0
+  propellant_capacity_kg: 20000.0
+  cargo_capacity_kg: 10000.0
+  max_trips_per_year: 12
+  tug_unit_capex_usd: 0.0
+  tug_annual_opex_usd: 0.0
+
+isru_plant:
+  plant_capex_usd: 150000000.0
+  plant_annual_opex_usd: 15000000.0
+  annual_production_capacity_kg: 100000.0
+  local_delivery_overhead_usd_kg: 50.0
+
+economics:
+  earth_launch_cost_usd_kg: 4000.0
+  annual_demand_kg: 50000.0
+  discount_rate: 0.10
+  horizon_years: 10
+  launch_cost_inflation_pct: 0.0
